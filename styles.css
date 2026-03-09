@@ -1,0 +1,9 @@
+.vox-sentence-highlight {
+  background-color: #fef08a !important;
+  color: #1e3a5f !important;
+  font-weight: bold !important;
+  padding: 2px 4px;
+  border-radius: 3px;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 0 8px rgba(254, 240, 138, 0.6);
+}
